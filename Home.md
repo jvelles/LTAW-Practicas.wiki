@@ -1,5 +1,7 @@
-# Bienvenido a mi wiki de LTAW
+# Bienvenidos a mi wiki de LTAW!!!!
 
+***
+![](https://github.com/jvelles/LTAW-Practicas/blob/main/P0/Cabecera%20wiki.png)
 
 * Portada o cabecera general (para saber en qué lugar de la wiki estamos)
 

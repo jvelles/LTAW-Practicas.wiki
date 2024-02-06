@@ -1,18 +1,18 @@
 # Bienvenidos a mi wiki de LTAW!!!!
 
-![](https://github.com/jvelles/LTAW-Practicas/blob/main/P0/Cabecera%20wiki.png)
+![](https://github.com/jvelles/LTAW-Practicas/blob/main/P0/cabecera%20wikii.png)
 
 ***
 
 ## ÍNDICE DE CONTENIDO
 
-* [CV] (#cv)
+* [CV](#cv)
 
-* [Descripción técnica] (#Descripción técnica)
+* [Descripción técnica](#Descripción-técnica)
 
-* [Enlaces] (#Enlaces)
+* [Enlaces](#Enlaces)
 
-* [Licencia] (#Licencia)
+* [Licencia](#Licencia)
 
 ***
 

@@ -3,7 +3,8 @@
 ***
 ![](https://github.com/jvelles/LTAW-Practicas/blob/main/P0/Cabecera%20wiki.png)
 
-* Portada o cabecera general (para saber en qué lugar de la wiki estamos)
+***
+
 
 * Índice de contenido: Enlaces a las diferentes secciones de la página principal
 

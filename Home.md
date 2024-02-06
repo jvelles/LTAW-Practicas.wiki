@@ -1,5 +1,5 @@
-Welcome to the LTAW-Practicas wiki!
+# Bienvenido a mi wiki de LTAW
 
-Prueba de edición
+Aqui voy a comentar mis prácticas de la asignatura de **LTAW**
 
 **Ahora esto está en negrita**

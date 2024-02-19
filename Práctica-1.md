@@ -8,7 +8,7 @@
 
 ## MANUAL DE USUARIO
 
-El propósito de esta práctica es desarrollar una aplicación web de una tienda de componentes informáticos. La aplicación cuenta con una interfaz de usuario (front-end) y un servidor web (back-end).
+El propósito de esta práctica consiste en hacer una aplicación web de una tienda básica, en mi caso es una tienda de componentes informáticos. La aplicación cuenta con una interfaz de usuario (front-end) y un servidor web (back-end).
 
 ### Servidor web
 

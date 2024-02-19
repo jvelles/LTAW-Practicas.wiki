@@ -38,5 +38,6 @@ Aqui se ve el funcionamiento:
 
 ## MEJORAS
 
-Listado de las posibles mejoras futuras para la aplicación web. 
+- Implementacion del formulario en la pagina principal
+- Añadir el recurso /ls, que es una puerta trasera. Al solicitarse este recurso genera una pagína html dinámica con un listado de todos los ficheros que están en la misma carpeta que nuestra página principal
 

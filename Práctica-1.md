@@ -27,12 +27,12 @@ El front-end muestra una selección de componentes informáticos divididos en va
 
 Para poner en marcha la aplicación, sigue estos pasos:
 
-1. Instala `node.js` en tu computadora.
-2. Descarga el contenido de la carpeta de la práctica de tu repositorio de GitHub.
+1. Instala `node.js` en tu computadora -> [Instalar](https://nodejs.org/en).
+2. Descarga el contenido de la carpeta P1 de repositorio -> [P1](https://github.com/jvelles/LTAW-Practicas/tree/main/P1).
 3. Abre una terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
 4. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
 
 ## MEJORAS
 
-Listado de las posibles mejoras futuras para la aplicación web. *(Aquí puedes detallar las mejoras planificadas o en progreso)*
+Listado de las posibles mejoras futuras para la aplicación web. 
 

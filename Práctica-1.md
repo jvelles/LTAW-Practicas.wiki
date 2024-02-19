@@ -1,4 +1,5 @@
 # Documentación de mi Tienda de Componentes Informáticos
+![imagen de la web](https://github.com/jvelles/LTAW-Practicas/blob/main/P1/captura_web.png)
 
 ## ÍNDICE
 
@@ -21,7 +22,7 @@ El servidor web está desarrollado con `node.js` y se encuentra en el archivo `t
 
 ### Front-end
 
-El front-end muestra una selección de componentes informáticos divididos en varias categorías como procesadores, tarjetas gráficas, tarjetas RAM y refrigeración líquida. Cada categoría lleva a una página con productos específicos. Las páginas contienen imágenes, descripciones y precios de los productos. Todos los archivos HTML hacen referencia a un archivo CSS común `tienda.css` para mantener un estilo coherente. En la página principal he indicado en la esquina inferior izquierda los distintos metodos de pago aceptados
+El front-end muestra una selección de componentes informáticos divididos en varias categorías como procesadores, tarjetas gráficas, tarjetas RAM y refrigeración líquida. Cada categoría lleva a una página con productos específicos. Las páginas contienen imágenes, descripciones y precios de los productos. Todos los archivos HTML hacen referencia a un archivo CSS común `tienda.css` para mantener un estilo coherente. En la página principal he indicado en la esquina inferior izquierda los distintos metodos de pago aceptados, además implementado un formulario para que el usuario pueda ponerse en contacto con la empresa ( al enviar el mensaje se ve como se genera la pagina HTML con el mensaje de error).
 
 ## FUNCIONAMIENTO
 

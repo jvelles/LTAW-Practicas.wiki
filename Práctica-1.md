@@ -33,6 +33,9 @@ Para poner en marcha la aplicación, sigue estos pasos:
 3. Abre una terminal en la carpeta descargada y ejecuta el comando `node tienda.js`.
 4. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
 
+Aqui se ve el funcionamiento:
+![demo](https://github.com/jvelles/LTAW-Practicas/blob/main/P1/public/demostraci%C3%B3n.gif)
+
 ## MEJORAS
 
 Listado de las posibles mejoras futuras para la aplicación web. 

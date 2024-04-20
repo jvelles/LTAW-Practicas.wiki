@@ -1,52 +1,62 @@
 # Documentación de mi Chat App
 ![imagen de la web](https://github.com/jvelles/LTAW-Practicas/blob/main/P3/image.png)
 
-# ÍNDICE
-
-- [Manual de Usuario](#manual-de-usuario)
+## Índice
+- [Introducción](#introducción)
+- [Back-end](#back-end)
+  - [Servidor](#servidor)
+  - [Cliente](#cliente)
+- [Front-end](#front-end)
 - [Funcionamiento](#funcionamiento)
-- [Mejoras](#mejoras)
+- [Animación del Proceso](#animación-del-proceso)
 
-## MANUAL DE USUARIO
+## Introducción
 
-### Objetivo
+El objetivo de esta práctica es desarrollar una aplicación Web de Chat que permita a múltiples usuarios comunicarse entre sí a través del navegador. La aplicación está compuesta por un programa servidor en Node.js y un cliente web. Cada vez que un usuario se conecta al servidor, este le envía un mensaje de bienvenida visible solo para él, mientras que a los demás participantes se les anuncia la llegada de un nuevo usuario.
 
-Desarrollar una aplicación web de chat que permite a múltiples usuarios comunicarse en tiempo real a través del navegador.
+## Back-end
 
-### Arquitectura
+### Servidor
 
-La aplicación consta de tres componentes principales:
+El servidor utiliza Node.js y la biblioteca `socket.io` para el intercambio de datos en tiempo real entre los clientes y el servidor. El servidor está configurado para escuchar en el puerto 9000. Las dependencias necesarias incluyen `socket.io`, `http`, `express` y `colors`. 
 
-1. **Servidor (`server.js`)**: Gestiona las conexiones, mensajes y comandos de los usuarios.
-2. **Cliente (`client.js`)**: Interfaz de usuario que se ejecuta en el navegador.
-3. **Página Web (`index.html`)**: Muestra el chat y captura la interacción del usuario.
+El servidor ofrece funcionalidades especiales accesibles a través de comandos que comienzan con `/`:
 
-### Funcionalidades del Servidor
+- `/help`: Muestra una lista de todos los comandos soportados.
+- `/list`: Devuelve el número de usuarios conectados.
+- `/hello`: Envía un saludo desde el servidor.
+- `/date`: Muestra la fecha actual.
+- `/hour`: Muestra la hora actual.
 
-El servidor utiliza Node.js y la biblioteca `socket.io` para la comunicación en tiempo real:
+Los mensajes que no comienzan con `/` se envían a todos los usuarios conectados.
 
-```javascript
-// server.js
-const express = require('express');
-const http = require('http');
-const socketIo = require('socket.io');
+### Cliente
 
-const app = express();
-const server = http.createServer(app);
-const io = socketIo(server);
+En el lado del cliente, se manejan las interacciones del usuario y los mensajes. Se implementa una función de audio que reproduce un sonido cada vez que se envía un mensaje. Las principales variables incluyen `username` para el nombre de usuario y `msg_entry` para gestionar los mensajes ingresados. Al enviar un mensaje, este se muestra en pantalla y luego se limpia el campo de entrada para permitir la continuación del chat.
 
-app.get('/', (req, res) => {
-    res.sendFile(__dirname + '/index.html');
-});
+## Front-end
 
-let users = {};
+El front-end consiste en un recuadro donde se muestran los mensajes escritos por los clientes. Se utilizan `HTML` y `CSS` para estructurar y estilizar la página.
 
-io.on('connection', (socket) => {
-    console.log('Nuevo usuario conectado');
-    socket.emit('message', 'Bienvenido al chat!');
-    // Más eventos y comandos aquí...
-});
+## Funcionamiento
 
-server.listen(9091, () => {
-    console.log('Servidor corriendo en http://localhost:9091');
-});
+Para ejecutar la aplicación, seguir los siguientes pasos:
+
+1. Instalar Node.js en el ordenador.
+2. Descargar la carpeta `P3` del repositorio.
+3. Abrir un terminal en la carpeta descargada y ejecutar los comandos siguientes:
+npm install
+npm i colors
+npm i express
+npm i http
+npm i socket.io
+
+4. Iniciar el servidor ejecutando `node chat-server.js`.
+5. Abrir un navegador y acceder a `http://localhost:9000`.
+
+## Animación del Proceso
+
+Aqui se ve el funcionamiento:
+
+¡Ahora solo queda disfrutar del chat!
+

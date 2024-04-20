@@ -53,6 +53,14 @@ npm i socket.io
 4. Iniciar el servidor ejecutando `node server.js`.
 5. Abrir un navegador y acceder a `http://localhost:9091`.
 
+## Mejoras
+
+Incluir sonidos cuando se reciben mensajes
+Permitir que los usuarios tengan nicknames
+Añadir la funcionalidad de "El usuario x está escribiendo..."
+Mostrar los usuarios que están conectados
+Mensajes directos entre usuarios
+
 ## Animación del Proceso
 
 Aqui se ve el funcionamiento:

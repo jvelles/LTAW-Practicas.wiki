@@ -55,11 +55,9 @@ npm i socket.io
 
 ## Mejoras
 
-Incluir sonidos cuando se reciben mensajes
-Permitir que los usuarios tengan nicknames
-Añadir la funcionalidad de "El usuario x está escribiendo..."
-Mostrar los usuarios que están conectados
-Mensajes directos entre usuarios
+- Incluir sonidos cuando se reciben mensajes
+- Permitir que los usuarios tengan nicknames
+- Mostrar los usuarios que están conectados
 
 ## Animación del Proceso
 

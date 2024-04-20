@@ -18,7 +18,7 @@ El objetivo de esta práctica es desarrollar una aplicación Web de Chat que per
 
 ### Servidor
 
-El servidor utiliza Node.js y la biblioteca `socket.io` para el intercambio de datos en tiempo real entre los clientes y el servidor. El servidor está configurado para escuchar en el puerto 9000. Las dependencias necesarias incluyen `socket.io`, `http`, `express` y `colors`. 
+El servidor utiliza Node.js y la biblioteca `socket.io` para el intercambio de datos en tiempo real entre los clientes y el servidor. El servidor está configurado para escuchar en el puerto 9091. Las dependencias necesarias incluyen `socket.io`, `http` y `express`. 
 
 El servidor ofrece funcionalidades especiales accesibles a través de comandos que comienzan con `/`:
 
@@ -46,13 +46,12 @@ Para ejecutar la aplicación, seguir los siguientes pasos:
 2. Descargar la carpeta `P3` del repositorio.
 3. Abrir un terminal en la carpeta descargada y ejecutar los comandos siguientes:
 npm install
-npm i colors
 npm i express
 npm i http
 npm i socket.io
 
-4. Iniciar el servidor ejecutando `node chat-server.js`.
-5. Abrir un navegador y acceder a `http://localhost:9000`.
+4. Iniciar el servidor ejecutando `node server.js`.
+5. Abrir un navegador y acceder a `http://localhost:9091`.
 
 ## Animación del Proceso
 

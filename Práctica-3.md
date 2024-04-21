@@ -62,6 +62,7 @@ npm i socket.io
 ## Animación del Proceso
 
 Aqui se ve el funcionamiento:
+
 ![demo](https://github.com/jvelles/LTAW-Practicas/blob/main/P3/demos.gif)
 
 ¡Ahora solo queda disfrutar del chat!

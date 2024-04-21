@@ -45,10 +45,10 @@ Para ejecutar la aplicación, seguir los siguientes pasos:
 1. Instalar Node.js en el ordenador.
 2. Descargar la carpeta [P3](https://github.com/jvelles/LTAW-Practicas/tree/main/P3) del repositorio.
 3. Abrir un terminal en la carpeta descargada y ejecutar los comandos siguientes:
-npm install
-npm i express
-npm i http
-npm i socket.io
+- npm install
+- npm i express
+- npm i http
+- npm i socket.io
 
 4. Iniciar el servidor ejecutando `node server.js`.
 5. Abrir un navegador y acceder a `http://localhost:9091`.

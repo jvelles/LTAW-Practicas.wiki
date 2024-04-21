@@ -58,6 +58,7 @@ npm i socket.io
 - Incluir sonidos cuando se reciben mensajes
 - Permitir que los usuarios tengan nicknames
 - Mostrar los usuarios que están conectados
+- Mensaje cuando uno de los usuarios se desconecta
 
 ## Animación del Proceso
 

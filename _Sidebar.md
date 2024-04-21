@@ -1,4 +1,5 @@
-[Enlace a la página principal](https://github.com/jvelles/LTAW-Practicas)
+[Enlace a la página principal](https://github.com/jvelles/LTAW-Practicas/wiki)
+[Enlace a la página de codigo](https://github.com/jvelles/LTAW-Practicas)
 
 ## Documentación
 

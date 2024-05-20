@@ -63,7 +63,7 @@ Para poner en marcha la aplicación, sigue estos pasos:
 
 Aquí se ve el funcionamiento:
 
-![demo](https://github.com/jvelles/LTAW-Practicas/blob/main/P2/demos.gif)
+![demo](https://github.com/jvelles/LTAW-Practicas/blob/main/P2/demo.gif)
 
 ## MEJORAS
 

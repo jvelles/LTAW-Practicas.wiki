@@ -14,7 +14,7 @@ El propósito de esta práctica consiste en añadir a la anterior práctica meca
 
 El servidor web está desarrollado con Node.js y se encuentra en el archivo `tienda.js`. La estructura principal es la siguiente:
 
-1. Importación de los módulos `express`, `body-parser`, `express-session`, y `ejs`: `npm install express body-parser express-session ejs`
+1. Importación de los módulos `express`, `body-parser`, `express-session`, y `ejs`
 
 2. Configuración del puerto de escucha del servidor (9090).
 3. Configuración de vistas y rutas.
@@ -45,7 +45,7 @@ Para poner en marcha la aplicación, sigue estos pasos:
 
 1. Instala Node.js en tu computadora.
 2. Descarga el contenido de la carpeta `P2` del repositorio.
-3. Abre una terminal en la carpeta descargada y ejecuta el comando `npm install` para instalar las dependencias.
+3. Abre una terminal en la carpeta descargada y ejecuta el comando `npm install express body-parser express-session ejs`` para instalar las dependencias.
 4. Ejecuta el comando `node tienda.js`.
 5. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
 

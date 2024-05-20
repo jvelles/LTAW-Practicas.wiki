@@ -1,1 +1,60 @@
-wqdq
+# Tienda de Componentes Informáticos
+
+## ÍNDICE
+- [Manual de Usuario](#manual-de-usuario)
+- [Funcionamiento](#funcionamiento)
+- [Mejoras](#mejoras)
+
+## MANUAL DE USUARIO
+
+El propósito de esta práctica consiste en añadir a la anterior práctica mecanismos que permitan una interacción entre el cliente y el servidor. Las páginas que nos devuelva el servidor serás dinámicas, y contendrán información generada al vuelo
+
+### Servidor web
+
+El servidor web está desarrollado con Node.js y se encuentra en el archivo `tienda.js`. La estructura principal es la siguiente:
+
+1. Importación de los módulos `express`, `body-parser`, `express-session`, `fs` y `path`.
+2. Configuración del puerto de escucha del servidor (9090).
+3. Configuración de vistas y rutas.
+4. Página HTML de error para recursos no disponibles (error.html).
+5. Inicio del servidor con el método `.listen()` en el puerto especificado.
+
+### Front-end
+
+El front-end muestra una selección de componentes informáticos divididos en varias categorías como procesadores, tarjetas gráficas, tarjetas RAM y refrigeración líquida. Todos los archivos HTML hacen referencia a un archivo CSS común `tienda.css` para mantener un estilo coherente.
+
+
+## FUNCIONAMIENTO
+
+Para poner en marcha la aplicación, sigue estos pasos:
+
+1. Instala Node.js en tu computadora.
+2. Descarga el contenido de la carpeta `P2` del repositorio.
+3. Abre una terminal en la carpeta descargada y ejecuta el comando `npm install` para instalar las dependencias.
+4. Ejecuta el comando `node tienda.js`.
+5. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
+
+Aquí se ve el funcionamiento:
+
+![Demostración](path/to/demonstration.gif)
+
+## MEJORAS
+
+### Autocompletado de Búsqueda
+
+La página principal ofrece la opción de buscar un producto mediante una caja de búsqueda. Al escribir 3 o más caracteres, aparece un menú desplegable con las opciones posibles. Al apretar el botón de buscar se enviará esta información, y el servidor devolverá una página con información sobre el producto o irá directamente a la página del producto.
+
+### Procesamiento de la Compra
+
+Una vez que el usuario ha metido productos en el carrito, puede finalizar la compra. La tienda muestra una página con el contenido actual del carrito y un formulario para solicitar al usuario los siguientes datos adicionales: dirección de envío y número de tarjeta para realizar el pago. Una vez introducidos, la tienda confirma que el pedido se ha realizado y almacena este pedido en la base de datos (`tienda.json`).
+
+### Control de Stock
+
+Se implementa el control de stock: al añadir un producto al carrito, se decremente el stock y se almacena en la base de datos. Si el stock de un producto es 0, NO aparece la opción de añadir al carrito. Además, si queremos reestablecer el Stock de los productos, con el comando ' node scripts/updateStock.js ' se reestablece el stock.
+
+### Navegación
+
+Se ha añadido un botón para volver a la página principal desde el carrito.
+
+
+Con esta estructura y las mejoras implementadas, la tienda de componentes informáticos ofrece una experiencia más completa y funcional para los usuarios y administradores.

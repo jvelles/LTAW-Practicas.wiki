@@ -13,7 +13,8 @@ El propósito de esta práctica consiste en añadir a la anterior práctica meca
 
 El servidor web está desarrollado con Node.js y se encuentra en el archivo `tienda.js`. La estructura principal es la siguiente:
 
-1. Importación de los módulos `express`, `body-parser`, `express-session`, `fs` y `path`.
+1. Importación de los módulos `express`, `body-parser`, `express-session`, `fs` y `path`: `npm install express body-parser express-session`
+
 2. Configuración del puerto de escucha del servidor (9090).
 3. Configuración de vistas y rutas.
 4. Página HTML de error para recursos no disponibles (error.html).

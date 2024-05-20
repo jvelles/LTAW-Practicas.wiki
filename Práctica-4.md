@@ -37,4 +37,4 @@ Para que la aplicación funcione correctamente, sigue estos pasos:
 
 Podemos ver una animación de todo el proceso de funcionamiento:
 
-![Animación del proceso de funcionamiento](ruta/a/la/animacion.gif)
+![Animación del proceso de funcionamiento](https://github.com/jvelles/LTAW-Practicas/blob/main/P4/demo.gif)

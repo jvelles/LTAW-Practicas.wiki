@@ -1,3 +1,5 @@
+![imagen de la web](https://github.com/jvelles/LTAW-Practicas/blob/main/P4/captura.png)
+
 # Índice
 1. [Manual de Usuario](#manual-de-usuario)
 2. [Funcionamiento](#funcionamiento)

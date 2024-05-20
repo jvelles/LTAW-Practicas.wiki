@@ -50,7 +50,7 @@ Una vez que el usuario ha metido productos en el carrito, puede finalizar la com
 
 ### Control de Stock
 
-Se implementa el control de stock: al añadir un producto al carrito, se decremente el stock y se almacena en la base de datos. Si el stock de un producto es 0, NO aparece la opción de añadir al carrito. Además, si queremos reestablecer el Stock de los productos, con el comando "node scripts/updateStock.js"  se reestablece el stock.
+Se implementa el control de stock: al añadir un producto al carrito, se decremente el stock y se almacena en la base de datos. Si el stock de un producto es 0, NO aparece la opción de añadir al carrito. Además, si queremos reestablecer el Stock de los productos, con el comando ('node scripts/updateStock.js')  se reestablece el stock.
 
 ### Navegación
 

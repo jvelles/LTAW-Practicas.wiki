@@ -4,7 +4,7 @@
 3. [Mejoras](#mejoras)
 
 # Manual de Usuario
-El objetivo de esta práctica es convertir el chat de la Práctica 3 en una aplicación nativa con Electron. La interfaz gráfica muestra la versión de Node.js, la de Electron y la de Chrome, la URL a la que se deben conectar los clientes para chatear, un código QR para facilitar la conexión y un botón de pruebas para enviar un mensaje a todos los clientes conectados.
+El objetivo de esta práctica es convertir el chat de la Práctica 3 en una aplicación nativa con Electron. La interfaz gráfica muestra la versión de Node.js, la de Electron y la de Chrome, el número de usuarios conectados, la URL a la que se deben conectar los clientes para chatear, un botón de pruebas para enviar un mensaje a todos los clientes conectados. y como mejora un código QR para facilitar la conexión.
 
 # Funcionamiento
 Para que la aplicación funcione correctamente, sigue estos pasos:

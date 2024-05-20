@@ -1,4 +1,4 @@
-# Tienda de Componentes Informáticos
+# Documentación de mi Tienda de Componentes Informáticos
 ![imagen de la web](https://github.com/jvelles/LTAW-Practicas/blob/main/P2/image.png)
 
 ## ÍNDICE

@@ -34,7 +34,7 @@ Para poner en marcha la aplicación, sigue estos pasos:
 4. Ejecuta el comando `node tienda.js`.
 5. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
 
-## Usuarios
+# Usuarios
 
 A continuación se muestra una lista de usuarios con acceso (Sólo podremos acceder si son válidos estos usuarios):
 

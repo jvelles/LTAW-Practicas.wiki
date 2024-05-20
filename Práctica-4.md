@@ -13,7 +13,7 @@ Para que la aplicación funcione correctamente, sigue estos pasos:
     - Descarga e instala Node.js desde [nodejs.org](https://nodejs.org).
 
 2. **Descargar la carpeta del proyecto desde mi repositorio**:
-    - Clona o descarga el repositorio que contiene la carpeta del proyecto `P4`.
+    - Clona o descarga el repositorio que contiene la carpeta del proyecto [P4](https://github.com/jvelles/LTAW-Practicas/tree/main/P4).
 
 3. **Abrir un terminal en la carpeta descargada**:
     - Navega hasta la carpeta del proyecto `P4` utilizando el terminal.

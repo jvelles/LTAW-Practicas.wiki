@@ -23,18 +23,7 @@ El servidor web está desarrollado con Node.js y se encuentra en el archivo `tie
 
 El front-end muestra una selección de componentes informáticos divididos en varias categorías como procesadores, tarjetas gráficas, tarjetas RAM y refrigeración líquida. Todos los archivos HTML hacen referencia a un archivo CSS común `tienda.css` para mantener un estilo coherente.
 
-
-## FUNCIONAMIENTO
-
-Para poner en marcha la aplicación, sigue estos pasos:
-
-1. Instala Node.js en tu computadora.
-2. Descarga el contenido de la carpeta `P2` del repositorio.
-3. Abre una terminal en la carpeta descargada y ejecuta el comando `npm install` para instalar las dependencias.
-4. Ejecuta el comando `node tienda.js`.
-5. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
-
-# Usuarios
+### Usuarios
 
 A continuación se muestra una lista de usuarios con acceso (Sólo podremos acceder si son válidos estos usuarios):
 
@@ -47,6 +36,17 @@ A continuación se muestra una lista de usuarios con acceso (Sólo podremos acce
   - **Nombre Real:** Javier
   - **Correo Electrónico:** user1@example.com
   - **Contraseña:** 1212
+
+## FUNCIONAMIENTO
+
+Para poner en marcha la aplicación, sigue estos pasos:
+
+1. Instala Node.js en tu computadora.
+2. Descarga el contenido de la carpeta `P2` del repositorio.
+3. Abre una terminal en la carpeta descargada y ejecuta el comando `npm install` para instalar las dependencias.
+4. Ejecuta el comando `node tienda.js`.
+5. Una vez que la terminal muestre el mensaje `Servidor ejecutándose en http://localhost:9090`, abre tu navegador y visita la dirección indicada.
+
 
 Aquí se ve el funcionamiento:
 
